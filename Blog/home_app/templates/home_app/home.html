@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block links %}
+    <link rel="stylesheet" href="{% static 'home_app/css/home.css' %}">
+{% endblock %}
+
+{% block content %}
+    <h2>home page</h2>
+    <img src="{% static 'home_app/images/' %}" alt="">
+{% endblock %}
